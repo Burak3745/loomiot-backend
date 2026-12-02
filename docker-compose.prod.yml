@@ -75,3 +75,7 @@ volumes:
   mosquitto_data:
   caddy_data:
   caddy_config:
+
+networks:
+  proxy_net:
+    external: true
