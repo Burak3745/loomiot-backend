@@ -4,5 +4,12 @@
 }
 
 {$NODERED_DOMAIN} {
-	reverse_proxy nodered:1880
+	@google_smarthome path /oauth* /token* /smarthome* /check*
+    handle @google_smarthome {
+        reverse_proxy nodered:3001
+    }
+
+    handle {
+        reverse_proxy nodered:1880
+    }
 }
