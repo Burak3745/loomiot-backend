@@ -60,6 +60,7 @@ services:
       - "443:443/udp"
     environment:
       DOMAIN: ${DOMAIN:?DOMAIN .env içinde tanımlı olmalı}
+      NODERED_DOMAIN: ${NODERED_DOMAIN:?NODERED_DOMAIN .env içinde tanımlı olmalı}
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
       - caddy_data:/data
