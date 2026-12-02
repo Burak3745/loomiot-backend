@@ -79,7 +79,7 @@ router.delete('/:id', validId, async (req, res) => {
 
   await Log.deleteMany({ deviceId: device._id });
   await device.deleteOne();
-  res.status(204).json({ message: 'Cihaz başarıyla silindi' }).end();
+  res.status(204).end();
 });
 
 // Cihaza komut gönder: { "action": "ON" }

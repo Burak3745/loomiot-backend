@@ -2,3 +2,7 @@
 {$DOMAIN} {
 	reverse_proxy app:3000
 }
+
+{$NODERED_DOMAIN} {
+	reverse_proxy nodered:1880
+}
